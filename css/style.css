@@ -125,9 +125,9 @@ header .links {
 .head .links:hover ul {
   display: block;
 }
-/*.head .links.open ul { 
+.head .links.open ul { 
   display: block; 
-}*/
+}
 .head .links ul li a {
   display: block;
   padding: 15px;
