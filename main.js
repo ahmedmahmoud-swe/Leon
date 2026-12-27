@@ -13,7 +13,7 @@ dark.addEventListener("click", function (e) {
   }
 });
 
-const menu = document.querySelector(".head .links");
+/*const menu = document.querySelector(".head .links");
 document
   .querySelector(".head .links .icon")
-  .addEventListener("click", () => menu.classList.toggle("open"));
+  .addEventListener("click", () => menu.classList.toggle("open"));*/
